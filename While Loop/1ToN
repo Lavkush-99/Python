@@ -1,0 +1,6 @@
+i=1
+n=int(input("Enter number N :"))
+print("The number printed from 1toN is: ")
+while i<=n:
+    print(i)
+    i+=1

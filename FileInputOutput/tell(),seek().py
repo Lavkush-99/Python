@@ -1,0 +1,7 @@
+f=open("C:/Users/lav01/Documents/apple.txt","w")
+print(f.tell())
+f.write("Lavkush yadav belong from gonda district")
+print(f.tell())
+f.seek(0)
+f.write("Name")
+print(f.tell())
